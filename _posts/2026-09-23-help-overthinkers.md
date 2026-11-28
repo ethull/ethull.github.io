@@ -10,6 +10,13 @@ display-date:  2026-03-31
 permalink: help-overthinkers.html
 ---
 
+## TLDR version
+1. become aware: becoming aware of your core problems is the first step to learning to live with them rather than being controlled by them: spend some time reflecting and thinking about what core problems or beliefs disable you from getting better
+2. keep things simple: the 80-20 rule dictates that 80% of outcomes come from 20% of inputs, so if you allocate enougth time to something simple regularly, chances are it will work! I recomend some kind of active breathing / somatic and then some time just being without trying to do anything.
+3. simple example: a simple routine could be as simple as: 5-10 mins of deep breathing with counts 1-2 times throughout your day, and a 30 mins of thinking time alone outside the house with no distractions once a week. A simple habit tracker could really help making this a habit.
+4. make time: for most things in life if you want to suceed, you have to somehow find time for them, for you mental health might be no different and this might be unfair and difficult but its true. This may look like prioritising and allocating regular time for your mental health and more time around lifes challenges or even just before certain events. This might be tougth, but it might help you have more room for the things that are important to you and really live life.
+5. more help: for further readering to implement and complement (not replace!) your simple routine: looking at some breathing / somatic exercises online, atomic habits, happyness trap or where ever you there you are might help
+
 ## Introduction
 
 As an cronic overthinker living a practical and fulfilling life can be difficult, in this article I give some help / advice.
@@ -17,8 +24,6 @@ As an cronic overthinker living a practical and fulfilling life can be difficult
 2. routine stupid simple: simple routine applicable to anyone that will make a huge difference on its own
 3. going further: a few good books that can help supplement and implement our stupid simple routine
 4. making a plan and final comments: a few general guidelines and things to remember to help with above
-
-If you want to get the post from this post with the least reading, please just read 2. :)
 
 ## The traps
 
@@ -118,7 +123,6 @@ What exercises make sense
 
 ## Final comments
 
-- // remember simple does work with enought time, if its not working, maybe
 - for social skills and technique for exercises: remember rigid thinking and brain capacity can be a problem just as much as the skills/technique themselves, and this is more about simple practise and consistency rather than just reading or perfect technique
 - on being yourself: its up to you how much to change yourself to mesh with people you might not get along with, outside of work and for friendships I would be careful of this as it will get tiring, however I would say having some limits to not go too far is not masking just a good habit
 - if you are willing to be flexible and make room for thoughts and emotions as they come up, you will be surprised how much capacity you will free up to be your true self and do what you want to do
@@ -127,6 +131,13 @@ What exercises make sense
 Good luck!
 
 
+
+Improvements here
+- doesn't consider that not all the the traps are inheriently bad, just things to be aware of and manage, and they are not things to annilihate not thats something we can even do...
+- traps section could be better, maybe I make it a bit broader
+
+
+- // remember simple does work with enought time, if its not working, maybe
 
 Do want to keep this, simple but think I got to be careful of perfectionisum at this point ...
 
@@ -145,3 +156,6 @@ EG: leave your phone in a room, go into anouther room, count then breath deeply,
 You might find that a simple AI session might provide you with the core points for some books, but for others if might be worth allocating the time to dive in deep and practise to really understand the book.
 
 - // pick an exercise: whether deep breathing, or any kind of somatic exercise and just do it
+
+- spend some time reflecting to be aware of what your core problems that stop you from getting better are, you don't need to fight them off here, just simple awareness: literal / black-and-white thinking, attention spans / implusivity problems, emotional capacity / cognative load, or any other core problems or beliefs you may have
+- come up with a super simple routine and do it 1-2 times daily

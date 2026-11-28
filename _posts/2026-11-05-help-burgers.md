@@ -77,7 +77,8 @@ So here is three things you can do right now
 - live life, its worth living!
     - learn to make room for you brain so you can open up time to focus on what matters to you
     - with that capacity: find out what is important to you, really engage in it
-    - find your people, find what you love to do
+    - find your people, where you can just be yourself with some limits/awareness
+    - find what you love to do
     - accept there are some things you can and may not be able to do, but don't shy away from challenge, if you take things one step at a time and make-room you might be surprised at what you can do!
     - its better to live a difficult life than suffer through a empty one
     - there is some suffering in this and you do need to get uncomfortable but it doesn't need to be as bad as you think!
