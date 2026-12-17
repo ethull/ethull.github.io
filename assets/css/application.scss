@@ -51,13 +51,32 @@ body {
   min-height: 8rem; // Matches typical title + subtitle height
   display: flex;
   align-items: center; // Center content vertically
+
+  // Phones: line the hero text up with the page content gutter (see .main-content-inner)
+  @include mobile {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
 }
 
 // 3-Column Responsive Grid System
 .site-grid {
   max-width: 1400px; // Container constraint for better sidebar positioning
   margin: 0 auto; // Center the layout on all screen sizes
-  padding: 2rem; // Uniform spacing around the container
+
+  // Mobile-first spacing around the container (rem = 20px, see $body-size in _main.scss).
+  // Phone: vertical only, the horizontal gutter comes from .main-content-inner (one layer).
+  padding: 1rem 0;
+
+  // Tablet (769px - 1023px): moderate side spacing
+  @include tablet {
+    padding: 1.5rem 1rem;
+  }
+
+  // Desktop (1024px+): original uniform spacing, unchanged
+  @include desktop {
+    padding: 2rem;
+  }
 
   .columns {
     margin: 0; // Remove default Bulma margins
@@ -67,7 +86,7 @@ body {
       // Hidden on mobile/tablet, visible on desktop
       display: none;
       
-      @media screen and (min-width: 1024px) {
+      @include desktop {
         display: block;
         flex: none;
         width: 16.66667%; // 2/12 columns
@@ -81,13 +100,23 @@ body {
       width: 100%;
       margin: 0 auto;
       max-width: 768px; // Maintain readable line length
-      padding: 0 1rem; // Add horizontal padding on all screens
-      
-      @media screen and (min-width: 768px) {
-        max-width: 900px; // Slightly wider on tablet
+      padding: 0 0.75rem; // Horizontal gutter for phones/tablets (desktop sets its own below)
+
+      // post.html and categories.html wrap content in Bulma's .section (1.5rem side padding).
+      // Inside this grid that doubles the gutter on phones/tablets, so drop it there.
+      // Desktop keeps the original .section padding.
+      @include touch {
+        .section {
+          padding-left: 0;
+          padding-right: 0;
+        }
+      }
+
+      @include tablet {
+        max-width: 900px; // Slightly wider on tablet (Bulma tablet = 769px)
       }
       
-      @media screen and (min-width: 1024px) {
+      @include desktop {
         flex: none;
         width: 66.66667%; // 8/12 columns
         max-width: none; // Use grid width on desktop
@@ -105,7 +134,7 @@ body {
       // Hidden on mobile/tablet, visible on desktop  
       display: none;
       
-      @media screen and (min-width: 1024px) {
+      @include desktop {
         display: block;
         flex: none;
         width: 16.66667%; // 2/12 columns
@@ -231,7 +260,7 @@ body {
   padding-top: 2rem;
   
   // Constrain width on desktop like content
-  @media screen and (min-width: 1024px) {
+  @include desktop {
     max-width: 65ch;
     margin-left: auto;
     margin-right: auto;
@@ -253,7 +282,7 @@ body {
     max-width: 100%;
     
     // On mobile, ensure code blocks scroll instead of overflow
-    @media screen and (max-width: 768px) {
+    @include mobile {
       font-size: 0.875rem; // Slightly smaller on mobile
       padding: 0.75rem;
     }
@@ -280,7 +309,7 @@ body {
     display: block;
     white-space: nowrap;
     
-    @media screen and (max-width: 768px) {
+    @include mobile {
       display: block;
       overflow-x: auto;
       white-space: nowrap;
