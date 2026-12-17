@@ -6,7 +6,9 @@ hero_subtitle: "Browse posts by category"
 
 <script src="{{ "/assets/js/category-filter.js" | prepend: site.baseurl }}"></script>
 
-<section class="section">
+<!-- No Bulma .section here: its desktop side padding and the post-only `.section .content`
+     65ch rule squeeze this page. Same wrapper approach as blog.html / index.html. -->
+<section class="categories-page">
   <div class="container">
 
     <!-- Category Filter Tabs -->
