@@ -323,3 +323,33 @@ body {
   }
 }
 
+// Category filter tabs (categories.html)
+// Bulma's .tabs is a nowrap, overflow-x:auto flex box and its ul has flex-shrink:0.
+// Below 1024px we keep that as a swipe-scroll row; on desktop we let the tabs wrap.
+#category-tabs {
+  // Phone / tablet: horizontal scroll with edge shadows. The white "covers" use
+  // background-attachment: local (they move with the content) and the shadows are fixed
+  // to the box, so a shadow only shows on a side where more tabs are hidden. Pure CSS.
+  @include touch {
+    background:
+      linear-gradient(to right, rgba(255, 255, 255, 1) 30%, rgba(255, 255, 255, 0)),
+      linear-gradient(to left, rgba(255, 255, 255, 1) 30%, rgba(255, 255, 255, 0)) 100% 0,
+      radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0)),
+      radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0)) 100% 0;
+    background-color: #fff;
+    background-repeat: no-repeat;
+    background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%;
+    background-attachment: local, local, scroll, scroll;
+  }
+
+  // Desktop: wrap onto several rows so every category stays visible as the list grows.
+  // flex-shrink must be 1 here, otherwise the ul stays as wide as one long row and never wraps.
+  @include desktop {
+    ul {
+      flex-wrap: wrap;
+      flex-shrink: 1;
+      row-gap: 0.25rem;
+    }
+  }
+}
+

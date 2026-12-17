@@ -1,4 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
+  const tabsContainer = document.getElementById('category-tabs');
   const tabs = document.querySelectorAll('#category-tabs li');
   const sections = document.querySelectorAll('.category-section');
 
@@ -28,6 +29,7 @@ document.addEventListener('DOMContentLoaded', function() {
       tab.classList.remove('is-active');
       if (tab.dataset.filter === filter) {
         tab.classList.add('is-active');
+        scrollTabIntoView(tab);
       }
     });
 
@@ -38,6 +40,20 @@ document.addEventListener('DOMContentLoaded', function() {
       } else {
         section.style.display = section.dataset.category === filter ? 'block' : 'none';
       }
+    });
+  }
+
+  // On phones/tablets the tab row scrolls sideways: bring the active tab to the middle.
+  // Scrolls only the tab row (never the page), and does nothing when the tabs wrap (desktop)
+  // because there is nothing to scroll there.
+  function scrollTabIntoView(tab) {
+    if (!tabsContainer) return;
+    const box = tabsContainer.getBoundingClientRect();
+    const rect = tab.getBoundingClientRect();
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    tabsContainer.scrollBy({
+      left: (rect.left - box.left) - (box.width - rect.width) / 2,
+      behavior: reduceMotion ? 'auto' : 'smooth'
     });
   }
 
