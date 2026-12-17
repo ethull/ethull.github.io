@@ -4,6 +4,7 @@ title: Help for burgers
 description: Help with arseburgers
 categories:
     - Performance
+    - INTJ
 comments: true
 date: 2026-09-23T14:00:00.000Z
 display-date:  2026-03-31
